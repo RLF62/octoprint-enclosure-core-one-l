@@ -9,7 +9,7 @@ This repository stores four customized Enclosure 4.13.2 plugin files for a Core 
 - Pushover delivery through the separately configured Pushover plugin. Temperature and sensor failure alerts use it with repeat protection.
 - An Enclosure settings control to check this repository, install a newer saved update, and restart OctoPrint.
 
-The archive contains `__init__.py`, `static/js/enclosure.js`, `templates/enclosure_settings.jinja2`, and `templates/enclosure_tab.jinja2`. It contains no server configuration or credentials.
+The archive contains `__init__.py`, `static/js/enclosure.js`, `templates/enclosure_settings.jinja2`, and `templates/enclosure_tab.jinja2`. The same files are visible in [`source/octoprint_enclosure`](source/octoprint_enclosure) for review. No server configuration or credentials are included.
 
 ## Use the button
 
@@ -18,8 +18,7 @@ In OctoPrint, open **Settings → Enclosure → Core One L updates**. Click **Ch
 If a normal Enclosure plugin reinstall removes the button, restore it using the command below from the Pi's SSH terminal. This restore is limited to Enclosure **4.13.2**; if the upstream plugin version changes, review and adapt the changes before applying.
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/RLF62/octoprint-enclosure-core-one-l/main/restore.py -o /tmp/restore-enclosure.py
-/opt/octopi/oprint/bin/python /tmp/restore-enclosure.py --apply
+curl -fsSL https://raw.githubusercontent.com/RLF62/octoprint-enclosure-core-one-l/main/restore.py -o /tmp/restore-enclosure.py && /opt/octopi/oprint/bin/python /tmp/restore-enclosure.py --apply
 ```
 
 The script checks that OctoPrint is idle, validates the archive's SHA-256 digest, backs up the current files, applies the four saved files, and requests an OctoPrint restart. Run without `--apply` to check the version only. After restoration, confirm **Pushover** is selected under Enclosure notifications and use **Send Test Pushover**.
