@@ -13,4 +13,4 @@ Rick ordered the [plexiglass sheet from Amazon](https://a.co/d/09DolNZh) for the
 | `pi_to_relay_v8 (2).dip` | DipTrace PCB design |
 | `pi_to_relay_v8_gerber.zip` | Gerber and drill package for the interconnect board |
 
-OctoPrint case build: [Octoprint Enclosure Control Box on Printables](https://www.printables.com/model/242308-octoprint-enclosure-control-box). See that page for the case build and its original files.\n\nThe STL files are provided as supplied; verify orientation, material suitability, and clearances against your installed heater. The PCB fabrication files do not replace a checked parts list or electrical inspection.
+OctoPrint case build: [Octoprint Enclosure Control Box on Printables](https://www.printables.com/model/242308-octoprint-enclosure-control-box). [Additional case build information in Drive](https://drive.google.com/drive/folders/1yx0brEe_qnBon6Wgc3wK97IyW_cHOmaJ), shared by Rick.\n\nThe STL files are provided as supplied; verify orientation, material suitability, and clearances against your installed heater. The PCB fabrication files do not replace a checked parts list or electrical inspection.
