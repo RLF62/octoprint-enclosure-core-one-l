@@ -1,8 +1,8 @@
 # Core One L heater hardware files
 
-This folder contains the replacement plexiglass panel design, printable parts, and Pi-to-relay PCB source and Gerbers used for Rick's Core One L chamber heater build. See the [main README](../README.md#core-one-l-chamber-heater-hardware) for the build overview and electrical precautions.
+This folder contains the replacement plexiglass panel design, printable parts, and Pi-to-relay PCB source and Gerbers used for Core One L chamber heater build. See the [main README](../README.md#core-one-l-chamber-heater-hardware) for the build overview and electrical precautions.
 
-Rick ordered the [plexiglass sheet from Amazon](https://a.co/d/09DolNZh) for the replacement panel. Confirm the selected sheet size and thickness against the panel design before cutting.\n\nThe SVG uses a 20 × 16 inch canvas; the panel outline is smaller and offset within it. The two large circular openings measure 2.9 inches in diameter. Preserve the SVG's inch units and verify scale, material thickness, mounting positions, and fit before cutting.
+This plexiglass [plexiglass sheet from Amazon](https://a.co/d/09DolNZh) was ordered for the replacement panel. Confirm the selected sheet size and thickness against the panel design before cutting.\n\nThe SVG uses a 20 × 16 inch canvas; the panel outline is smaller and offset within it. The two large circular openings measure 2.9 inches in diameter. Preserve the SVG's inch units and verify scale, material thickness, mounting positions, and fit before cutting.
 
 | File | Purpose |
 | --- | --- |
