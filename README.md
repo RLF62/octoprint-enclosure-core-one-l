@@ -23,6 +23,18 @@ curl -fsSL https://raw.githubusercontent.com/RLF62/octoprint-enclosure-core-one-
 
 The script checks that OctoPrint is idle, validates the archive's SHA-256 digest, backs up the current files, applies the four saved files, and requests an OctoPrint restart. Run without `--apply` to check the version only. After restoration, confirm **Pushover** is selected under Enclosure notifications and use **Send Test Pushover**.
 
+## Core One L chamber heater hardware
+
+This build adds a 400 W, 120 V recirculating heater to warm the chamber more quickly. The heater draws air from inside the enclosure and returns the warmed air to the chamber; it is not intended to draw in outside air. The heater used for this build is linked [here](https://www.amazon.com/dp/B0F62STF3M).
+
+- A custom printed mount holds the Raspberry Pi and the relay board that switches the heater's AC supply.
+- A replacement plexiglass panel takes the place of the top right enclosure panel. Its cutouts accommodate the heater and the printed mounting parts.
+- The two large circular airflow openings in the panel layout are **2.9 inches in diameter** (73.66 mm). The remaining outlined shapes represent cuts in the replacement panel, including the mounting features.
+
+The panel illustration is a layout reference, not a dimensioned cutting template. Use the original design file and verify the fit against the printer, heater, and mounts before cutting plexiglass. The printable and cutting files have not yet been added to this repository.
+
+**Electrical and heat safety:** The heater uses 120 V AC. Keep mains terminals enclosed, strain-relieve wiring, and separate it from the Pi and low-voltage sensor wiring. Use a relay and wiring rated for the heater load, preserve any heater thermal protection, and keep the airflow paths clear. Verify clearances and temperature behavior in the installed enclosure before unattended operation. OctoPrint software control alone is not an independent over-temperature cutoff.
+
 ## Publishing another update
 
 Capture the four changed installed files into `core-one-l-files.tar.gz` with the same internal paths, increment `version` in `update.json`, and set `archive_sha256` to the archive's SHA-256 digest. If `restore.py` changes, update `installer_sha256` too. The in-app button reads this manifest; it never stores GitHub credentials on the Pi.
