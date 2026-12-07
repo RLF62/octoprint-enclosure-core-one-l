@@ -28,6 +28,7 @@ The script checks that OctoPrint is idle, validates the archive's SHA-256 digest
 This build adds a 400 W, 120 V recirculating heater to warm the chamber more quickly. The heater draws air from inside the enclosure and returns the warmed air to the chamber; it is not intended to draw in outside air. The heater used for this build is linked [here](https://www.amazon.com/dp/B0F62STF3M).
 
 - A custom printed mount holds the Raspberry Pi and the relay board that switches the heater's AC supply.
+- [Pi-to-relay interconnect PCB on OSH Park](https://oshpark.com/shared_projects/ZjXFhrzb) (`pi_to_relay_v8_gerber`), shared by Rick. The board is 2.70 × 1.01 inches (68.5 × 25.6 mm). Confirm its connections and assembly parts against your build before ordering.
 - A replacement plexiglass panel takes the place of the top right enclosure panel. Its cutouts accommodate the heater and the printed mounting parts.
 - The two large circular airflow openings in the panel layout are **2.9 inches in diameter** (73.66 mm). The remaining outlined shapes represent cuts in the replacement panel, including the mounting features.
 
