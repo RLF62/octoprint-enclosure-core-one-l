@@ -32,7 +32,7 @@ This build adds a 400 W, 120 V recirculating heater to warm the chamber more qui
 - A replacement plexiglass panel takes the place of the top right enclosure panel. Its cutouts accommodate the heater and the printed mounting parts.
 - The two large circular airflow openings in the panel layout are **2.9 inches in diameter** (73.66 mm). The remaining outlined shapes represent cuts in the replacement panel, including the mounting features.
 
-This description is not a dimensioned cutting template. Use the original design file and verify the fit against the printer, heater, and mounts before cutting plexiglass. The printable and cutting files have not yet been added to this repository.
+Download the [replacement panel SVG](hardware/Plexi_cover_CoreOneL.svg), [printable parts and PCB files](hardware/), including the DipTrace source and Gerbers. The SVG has a 20 × 16 inch canvas; use its actual cut geometry and check units and fit against the printer, heater, and mounts before cutting plexiglass.
 
 **Electrical and heat safety:** The heater uses 120 V AC. Keep mains terminals enclosed, strain-relieve wiring, and separate it from the Pi and low-voltage sensor wiring. Use a relay and wiring rated for the heater load, preserve any heater thermal protection, and keep the airflow paths clear. Verify clearances and temperature behavior in the installed enclosure before unattended operation. OctoPrint software control alone is not an independent over-temperature cutoff.
 
